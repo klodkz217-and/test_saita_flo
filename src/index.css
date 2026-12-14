@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 90 20% 98%;
+    --foreground: 150 15% 20%;
+    --border: 150 10% 85%;
+    --input: 150 10% 70%;
+    --ring: 45 75% 60%;
+  }
+
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
+}

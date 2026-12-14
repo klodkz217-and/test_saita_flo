@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-hosting/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Секреты и локальные ключи в GitHub не отправляем
+.env
+.env.*
+!.env.example
+*.local
